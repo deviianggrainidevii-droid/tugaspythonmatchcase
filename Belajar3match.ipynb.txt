@@ -1,0 +1,47 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": []
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "code",
+      "source": [
+        "kode = \"REG\"\n",
+        "\n",
+        "match kode:\n",
+        "    case \"REG\":\n",
+        "            nama = \"REG\"\n",
+        "                    harga = 10000\n",
+        "                        case \"PREM\":\n",
+        "                                nama = \"Premiere\"\n",
+        "                                        harga = 8000\n",
+        "                                            case \"VIP\":\n",
+        "                                                    nama = \"VIP\"\n",
+        "                                                            harga = 3000\n",
+        "                                                                case _:\n",
+        "                                                                        nama = \"Tidak ditemukan\"\n",
+        "                                                                                harga = 0\n",
+        "\n",
+        "\n",
+        "                                                                                print(\"Nama Tiket :\", nama)\n",
+        "                                                                                print(\"Harga      :\", harga)"
+      ],
+      "metadata": {
+        "id": "OtgSoEG0eGGS"
+      },
+      "execution_count": null,
+      "outputs": []
+    }
+  ]
+}
